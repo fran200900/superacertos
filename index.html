@@ -1,427 +1,268 @@
+```html
 <!DOCTYPE html>
-
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-```
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperAcertos Oficial |Cadastro e bonus todos dia</title>
 
-<title>Super Acertos | Cadastre-se e Ganhe 30% de Bônus</title>
+    <meta name="description" content="Acesse a Super Acertos Oficial (SuperAcertos), conheça a plataforma, confira as informações de cadastro e consulte as condições promocionais disponíveis.">
 
-<meta name="description" content="Acesse a Super Acertos, faça seu cadastro e aproveite 30% de bônus. Confira uma plataforma rápida, prática e segura para seus palpites e apostas.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Super Acertos">
 
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <!-- Palavras-chave: não são um fator de ranqueamento do Google -->
+    <meta name="keywords" content="Super Acertos, SuperAcertos, Super Acerto, SuperAcerto, Super Acertos Oficial, SuperAcertos Oficial, Super Acertos Banca, SuperAcerto Banca, cadastro Super Acertos, plataforma Super Acertos">
 
-<meta name="author" content="Super Acertos">
+    <!-- URL canônica -->
+    <link rel="canonical" href="https://superacertosclub.com/">
 
-<!-- URL principal do site -->
-<link rel="canonical" href="https://superacertosclub.com/" />
+    <!-- Favicon -->
+    <link rel="icon" href="/login.png" type="image/png">
+    <link rel="apple-touch-icon" href="/login.png">
 
-<!-- Favicon -->
-<link rel="icon" href="/login.png" type="image/png">
-<link rel="apple-touch-icon" href="/login.png">
+    <!-- Open Graph -->
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Super Acertos Oficial | SuperAcertos">
+    <meta property="og:description" content="Conheça a Super Acertos, confira as informações da plataforma e consulte as condições de cadastro disponíveis.">
+    <meta property="og:url" content="https://superacertosclub.com/">
+    <meta property="og:site_name" content="Super Acertos">
+    <meta property="og:image" content="https://superacertosclub.com/login.png">
+    <meta property="og:image:alt" content="Super Acertos Oficial">
 
-<!-- Open Graph - Facebook, WhatsApp e redes sociais -->
-<meta property="og:locale" content="pt_BR">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Super Acertos | Cadastre-se e Ganhe 30% de Bônus">
-<meta property="og:description" content="Faça seu cadastro na Super Acertos e aproveite 30% de bônus. Acesse agora e confira a plataforma.">
-<meta property="og:url" content="https://superacertos.club/">
-<meta property="og:site_name" content="Super Acertos">
-<meta property="og:image" content="https://superacertos.club/login.png">
-<meta property="og:image:alt" content="Super Acertos">
+    <!-- Twitter/X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Super Acertos Oficial | SuperAcertos">
+    <meta name="twitter:description" content="Acesse a Super Acertos e confira as informações da plataforma e do cadastro.">
+    <meta name="twitter:image" content="https://superacertosclub.com/login.png">
 
-<!-- Twitter/X Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Super Acertos | 30% de Bônus">
-<meta name="twitter:description" content="Cadastre-se na Super Acertos e aproveite 30% de bônus.">
-<meta name="twitter:image" content="https://superacertos.club/login.png">
+    <!-- Pré-conexão -->
+    <link rel="preconnect" href="https://app.superacertos.club" crossorigin>
 
-<!-- Pré-conexão para melhorar carregamento -->
-<link rel="preconnect" href="https://app.superacertos.club" crossorigin>
-
-<!-- Dados estruturados para o Google -->
-<script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Super Acertos",
-    "url": "https://superacertos.club/",
-    "description": "Plataforma online com cadastro, palpites e ofertas promocionais.",
-    "inLanguage": "pt-BR"
-}
-</script>
-
-<style>
-
-    /* ==============================
-       RESET E CONFIGURAÇÕES GERAIS
-    ============================== */
-
-    :root {
-        --background: #000;
-        --text: #fff;
-        --accent: #f5a623;
+    <!-- Dados estruturados -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Super Acertos",
+        "alternateName": [
+            "SuperAcertos",
+            "Super Acerto",
+            "SuperAcerto",
+            "Super Acertos Oficial"
+        ],
+        "url": "https://superacertosclub.com/",
+        "description": "Página informativa da Super Acertos com acesso à plataforma e informações sobre cadastro.",
+        "inLanguage": "pt-BR"
     }
+    </script>
 
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+    <style>
+        :root {
+            --background: #000;
+            --text: #fff;
+            --accent: #f5a623;
+        }
 
-    html,
-    body {
-        width: 100%;
-        height: 100%;
-        min-height: 100%;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-        background: var(--background);
-        color: var(--text);
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            min-height: 100%;
+            background: var(--background);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+        }
 
-        font-family: Arial, Helvetica, sans-serif;
-    }
+        body {
+            overflow: hidden;
+        }
 
-    body {
-        overflow: hidden;
-    }
-
-    /* ==============================
-       CONTEÚDO SEO
-    ============================== */
-
-    /*
-        O conteúdo fica acessível aos mecanismos de busca,
-        mas não interfere na tela principal do iframe.
-    */
-
-    .seo-content {
-        position: absolute;
-
-        width: 1px;
-        height: 1px;
-
-        overflow: hidden;
-
-        clip: rect(0, 0, 0, 0);
-
-        white-space: nowrap;
-    }
-
-    /* ==============================
-       INSTRUÇÕES
-    ============================== */
-
-    .instructions {
-        position: fixed;
-
-        top: 10px;
-        left: 10px;
-
-        z-index: 1000;
-
-        padding: 10px 14px;
-
-        color: #fff;
-
-        background: rgba(0, 0, 0, 0.82);
-
-        border-radius: 8px;
-
-        font-size: 14px;
-        line-height: 1.4;
-
-        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
-
-        pointer-events: none;
-    }
-
-    /* ==============================
-       AVISO DE ERRO
-    ============================== */
-
-    .warning {
-        position: fixed;
-
-        bottom: 10px;
-        left: 10px;
-        right: 10px;
-
-        z-index: 1000;
-
-        display: none;
-
-        padding: 12px 14px;
-
-        color: #fff;
-
-        background: rgba(190, 70, 0, 0.95);
-
-        border-radius: 8px;
-
-        font-size: 14px;
-        line-height: 1.4;
-
-        text-align: center;
-    }
-
-    /* ==============================
-       CONTAINER DO IFRAME
-    ============================== */
-
-    .iframe-container {
-        width: 100vw;
-        height: 100vh;
-    }
-
-    iframe {
-        display: block;
-
-        width: 100%;
-        height: 100%;
-
-        border: 0;
-    }
-
-    /* ==============================
-       RESPONSIVIDADE
-    ============================== */
-
-    @media (max-width: 768px) {
+        /*
+        Conteúdo SEO acessível visualmente apenas para leitores
+        de tela não é recomendado como estratégia de SEO.
+        O conteúdo principal deve ser genuíno e visível.
+        */
+        .seo-content {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+        }
 
         .instructions {
-            top: 8px;
-            left: 8px;
-            right: 8px;
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            z-index: 1000;
+            padding: 10px 14px;
+            color: #fff;
+            background: rgba(0, 0, 0, 0.82);
+            border-radius: 8px;
+            font-size: 14px;
+            line-height: 1.4;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+            pointer-events: none;
+        }
 
-            font-size: 12px;
-
+        .warning {
+            position: fixed;
+            bottom: 10px;
+            left: 10px;
+            right: 10px;
+            z-index: 1000;
+            display: none;
+            padding: 12px 14px;
+            color: #fff;
+            background: rgba(190, 70, 0, 0.95);
+            border-radius: 8px;
+            font-size: 14px;
+            line-height: 1.4;
             text-align: center;
         }
 
-    }
-
-    /* ==============================
-       ACESSIBILIDADE
-    ============================== */
-
-    @media (prefers-reduced-motion: reduce) {
-
-        * {
-            scroll-behavior: auto !important;
+        .iframe-container {
+            width: 100vw;
+            height: 100vh;
         }
 
-    }
+        iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
 
-</style>
-```
+        @media (max-width: 768px) {
+            .instructions {
+                top: 8px;
+                left: 8px;
+                right: 8px;
+                font-size: 12px;
+                text-align: center;
+            }
+        }
 
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-```
-<!-- =====================================
-     CONTEÚDO PRINCIPAL PARA SEO
-====================================== -->
+    <!-- Conteúdo textual relacionado à página -->
+    <main class="seo-content">
+        <h1>Super Acertos Oficial — Conheça a SuperAcertos</h1>
 
-<main class="seo-content">
+        <p>
+            A Super Acertos, também pesquisada como SuperAcertos,
+            Super Acerto e SuperAcerto, é o tema desta página
+            informativa. Consulte os dados disponíveis sobre a
+            plataforma e o processo de cadastro.
+        </p>
 
-    <h1>
-        Super Acertos - Cadastre-se e Ganhe 30% de Bônus
-    </h1>
+        <h2>Como acessar a Super Acertos?</h2>
 
-    <p>
-        Acesse a Super Acertos e faça seu cadastro para aproveitar as ofertas
-        disponíveis na plataforma. Tenha acesso rápido e prático ao ambiente online.
-    </p>
+        <p>
+            Utilize o acesso disponibilizado nesta página para
+            consultar a plataforma Super Acertos e as informações
+            apresentadas durante o cadastro.
+        </p>
 
-    <h2>
-        Como acessar a Super Acertos?
-    </h2>
+        <h2>Super Acertos Oficial e informações de cadastro</h2>
 
-    <p>
-        Para começar, basta acessar a plataforma, realizar seu cadastro e seguir
-        as instruções apresentadas na tela.
-    </p>
+        <p>
+            Antes de utilizar a plataforma, confira os requisitos,
+            as regras de participação, os termos e as condições
+            aplicáveis. Ofertas promocionais podem estar sujeitas
+            a requisitos específicos.
+        </p>
+    </main>
 
-    <h2>
-        Cadastro e bônus
-    </h2>
+    <!-- Instruções de tela cheia -->
+    <div class="instructions" aria-hidden="true">
+        <strong>Modo Tela Cheia:</strong>
+        Pressione <strong>F11</strong> ou utilize o modo de
+        tela cheia do navegador.
+    </div>
 
-    <p>
-        Novos usuários podem conferir as condições promocionais disponíveis,
-        incluindo ofertas de bônus de cadastro, conforme os termos e condições
-        apresentados na plataforma.
-    </p>
+    <!-- Aviso de erro -->
+    <div
+        class="warning"
+        id="warning"
+        role="alert"
+        aria-live="polite">
+        O conteúdo não pôde ser carregado dentro desta página.
+        Tente acessar diretamente pelo navegador.
+    </div>
 
-</main>
+    <!-- Plataforma principal -->
+    <div class="iframe-container">
+        <iframe
+            id="myFrame"
+            title="Acesso à plataforma Super Acertos"
+            src="https://app.superacertos.club/pr/BEKLAbfT"
+            loading="eager"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="fullscreen; clipboard-read; clipboard-write; encrypted-media; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+    </div>
 
+    <!-- Mensagem sem JavaScript -->
+    <noscript>
+        <p>
+            Para acessar a plataforma Super Acertos, ative o
+            JavaScript no seu navegador.
+        </p>
+    </noscript>
 
-<!-- =====================================
-     INSTRUÇÕES DE TELA CHEIA
-====================================== -->
+    <!-- JavaScript -->
+    <script>
+        const iframe = document.getElementById("myFrame");
+        const warning = document.getElementById("warning");
 
-<div
-    class="instructions"
-    aria-hidden="true">
+        let iframeLoaded = false;
 
-    <strong>Modo Tela Cheia:</strong>
+        iframe.addEventListener("load", () => {
+            iframeLoaded = true;
+            warning.style.display = "none";
+        });
 
-    Pressione <strong>F11</strong>
-    ou utilize o modo de tela cheia do navegador.
-
-</div>
-
-
-<!-- =====================================
-     AVISO DE ERRO DO IFRAME
-====================================== -->
-
-<div
-    class="warning"
-    id="warning"
-    role="alert"
-    aria-live="polite">
-
-    ⚠️ O conteúdo não pôde ser carregado dentro desta página.
-    Tente acessar diretamente pelo navegador.
-
-</div>
-
-
-<!-- =====================================
-     PLATAFORMA PRINCIPAL
-====================================== -->
-
-<div class="iframe-container">
-
-    <iframe
-        id="myFrame"
-        title="Acesso à plataforma Super Acertos"
-
-        src="https://app.superacertos.club/pr/BEKLAbfT"
-
-        loading="eager"
-
-        referrerpolicy="strict-origin-when-cross-origin"
-
-        allow="
-            fullscreen;
-            clipboard-read;
-            clipboard-write;
-            encrypted-media;
-            picture-in-picture;
-            web-share
-        "
-
-        allowfullscreen>
-
-    </iframe>
-
-</div>
-
-
-<!-- =====================================
-     MENSAGEM PARA QUEM NÃO TEM JAVASCRIPT
-====================================== -->
-
-<noscript>
-
-    <p>
-        Para acessar a Super Acertos, ative o JavaScript no seu navegador.
-    </p>
-
-</noscript>
-
-
-<!-- =====================================
-     JAVASCRIPT
-====================================== -->
-
-<script>
-
-    const iframe = document.getElementById("myFrame");
-
-    const warning = document.getElementById("warning");
-
-    let iframeLoaded = false;
-
-
-    /*
-        Detecta quando o iframe foi carregado
-    */
-
-    iframe.addEventListener("load", () => {
-
-        iframeLoaded = true;
-
-    });
-
-
-    /*
-        Se o iframe não carregar em 10 segundos,
-        exibe uma mensagem de aviso
-    */
-
-    setTimeout(() => {
-
-        if (!iframeLoaded) {
-
-            warning.style.display = "block";
-
-        }
-
-    }, 10000);
-
-
-    /*
-        Tela cheia ao pressionar F11
-    */
-
-    document.addEventListener("keydown", (event) => {
-
-        if (event.key === "F11") {
-
-            event.preventDefault();
-
-
-            if (!document.fullscreenElement) {
-
-                document.documentElement
-                    .requestFullscreen?.()
-                    .catch(() => {});
-
+        setTimeout(() => {
+            if (!iframeLoaded) {
+                warning.style.display = "block";
             }
+        }, 10000);
 
-        }
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "F11") {
+                event.preventDefault();
 
-    });
-
-</script>
-
-
-<!-- =====================================
-     CLOUDFLARE INSIGHTS
-====================================== -->
-
-<script
-    type="module"
-    src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
-
-    integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ=="
-
-    data-cf-beacon='{
-        "version": "2024.11.0",
-        "token": "37b039d48bc24818a66d3576be7fc220",
-        "r": 1
-    }'
-
-    crossorigin="anonymous">
-
-</script>
-```
+                if (!document.fullscreenElement) {
+                    document.documentElement
+                        .requestFullscreen?.()
+                        .catch(() => {});
+                } else {
+                    document.exitFullscreen?.().catch(() => {});
+                }
+            }
+        });
+    </script>
 
 </body>
 </html>
+```
